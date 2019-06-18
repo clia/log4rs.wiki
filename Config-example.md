@@ -1,5 +1,6 @@
 Welcome to the log4rs wiki!
 
+```yml
 refresh_rate: 5 seconds
 appenders:
   file:
@@ -28,3 +29,4 @@ loggers:
     appenders:
       - file
     additive: false
+```
